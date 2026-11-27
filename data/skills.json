@@ -1,0 +1,111 @@
+{
+  "groups": [
+    {
+      "name": "Data & Reporting",
+      "items": [
+        "Power BI",
+        "Microsoft Excel",
+        "Jira",
+        "Confluence",
+        "GIS",
+        "SQL",
+        "DuckDB",
+        "Python",
+        "Tableau",
+        "Project Dashboards",
+        "Progress Reporting",
+        "SharePoint"
+      ]
+    },
+    {
+      "name": "Project & Program Management",
+      "items": [
+        "Project Lifecycle Management",
+        "Scope Management",
+        "Budget & Cost Control",
+        "Resource Allocation",
+        "Project Governance",
+        "Risk & Issue Management",
+        "Change Management",
+        "Stakeholder Management",
+        "Project Closeout"
+      ]
+    },
+    {
+      "name": "Project Controls & Scheduling",
+      "items": [
+        "Primavera P6",
+        "Microsoft Project",
+        "Critical Path Analysis",
+        "Milestone Tracking",
+        "Look-Ahead Planning",
+        "Schedule Variance Analysis",
+        "Earned Value Management (EVM)",
+        "Cost Forecasting",
+        "Project KPI Tracking"
+      ]
+    },
+    {
+      "name": "Electrical Infrastructure",
+      "items": [
+        "Substation Infrastructure",
+        "Transmission & Distribution (T&D)",
+        "Power Distribution Systems",
+        "Power Transformers",
+        "Switchgear",
+        "Circuit Breakers",
+        "Protection & Control Systems",
+        "Grounding & Earthing Systems"
+      ]
+    },
+    {
+      "name": "Construction & Field Execution",
+      "items": [
+        "Site Readiness",
+        "Construction Coordination",
+        "Contractor Management",
+        "Utility Coordination",
+        "Commissioning Coordination",
+        "Acceptance & Handover",
+        "Site Issue Resolution"
+      ]
+    },
+    {
+      "name": "Procurement & Vendors",
+      "items": [
+        "Equipment Procurement",
+        "Purchase Order Tracking",
+        "Material Planning",
+        "Supplier Management",
+        "Lead-Time Monitoring",
+        "Supply Chain Coordination"
+      ]
+    },
+    {
+      "name": "Quality & Compliance",
+      "items": [
+        "QA/QC",
+        "Factory Acceptance Testing (FAT)",
+        "Site Acceptance Testing (SAT)",
+        "Inspection & Test Plans (ITP)",
+        "Defect Tracking",
+        "Punch List Management",
+        "OSHA Safety Practices",
+        "Lockout/Tagout (LOTO)",
+        "Permit-to-Work (PTW)"
+      ]
+    },
+    {
+      "name": "Leadership & Communication",
+      "items": [
+        "Cross-Functional Team Coordination",
+        "Client Communication",
+        "Utility Stakeholder Management",
+        "Engineering Team Coordination",
+        "Vendor & Contractor Management",
+        "Executive Reporting",
+        "Issue Escalation"
+      ]
+    }
+  ]
+}

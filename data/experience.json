@@ -1,0 +1,75 @@
+{
+  "roles": [
+    {
+      "company": "Massachusetts Department of Transportation (MassDOT)",
+      "logo": "assets/images/logos/massdot.png",
+      "title": "Project Design Manager",
+      "start": "Jun 2024",
+      "end": "Present",
+      "location": "Boston, MA",
+      "description": "Direct end-to-end delivery of a federally funded National Electric Vehicle Infrastructure (NEVI) deployment, covering scope, engineering coordination, construction readiness, schedules and milestones.",
+      "highlights": [
+        "Directed NEVI deployment across 8+ sites and 5+ highway corridors, and achieved 100% on-time Phase 1 completion through schedule management, contractor oversight and utility coordination.",
+        "Led engineering design reviews and resolved 15+ pre-construction scope changes, assessing technical requirements and risks to minimize downstream construction delays.",
+        "Managed budgets, cost forecasts and financial controls across 50+ deliverables, tracking equipment procurement, material availability, vendor commitments and federal funding requirements.",
+        "Implemented Jira-to-Confluence reporting dashboards consolidating deliverables, milestones, schedule risks and dependencies, reducing manual reporting effort by 40%.",
+        "Coordinated National Grid, Eversource, consultants, charger manufacturers and contractors on electrical design and interconnections, and oversaw quality, safety and compliance across multiple jurisdictions with zero compliance findings."
+      ],
+      "technologies": [
+        "Jira",
+        "Confluence",
+        "Microsoft Excel",
+        "Power BI",
+        "Project dashboards",
+        "Project reporting"
+      ]
+    },
+    {
+      "company": "Accenture Consulting",
+      "logo": "assets/images/logos/accenture-consulting.svg",
+      "title": "Project Analyst",
+      "start": "Feb 2020",
+      "end": "Dec 2022",
+      "location": "India",
+      "description": "Coordinated enterprise project delivery across 3 concurrent workstreams, managing schedules, scope, budgets, resources, dependencies and stakeholder expectations.",
+      "highlights": [
+        "Improved on-time project delivery from 72% to 91% through milestone tracking, resource planning, schedule variance monitoring and proactive resolution of cross-workstream dependencies.",
+        "Strengthened financial governance with budget monitoring, cost controls and structured change management, reducing change-request exposure by $500K.",
+        "Prepared performance reports and management dashboards on delivery progress, financial risks, schedule deviations and cost-saving opportunities, supporting initiatives associated with $7M in annual cost savings.",
+        "Established governance routines (delivery plans, milestone reviews, action trackers and dependency logs) that improved accountability and visibility across 3 workstreams.",
+        "Managed risks and issues through RAID logs, mitigation plans, escalation procedures and stakeholder updates."
+      ],
+      "technologies": [
+        "Project dashboards",
+        "RAID logs",
+        "Action trackers",
+        "Dependency logs"
+      ]
+    },
+    {
+      "company": "Mphasis",
+      "logo": "assets/images/logos/mphasis.png",
+      "title": "Project Manager",
+      "start": "Jan 2019",
+      "end": "Jan 2020",
+      "location": "India",
+      "description": "Managed requirements, testing and release coordination between product owners, development teams and QA stakeholders.",
+      "highlights": [
+        "Translated business requirements, BRDs, FSDs, Jira user stories and wireframes into actionable deliverables, reducing requirement gaps and downstream rework by 35%.",
+        "Established requirements traceability with Requirements Traceability Matrices (RTMs), achieving 100% documented requirements coverage.",
+        "Led cross-functional defect review meetings, improving defect resolution rates by 40% and securing production release approvals through the Change Approval Framework (CAF).",
+        "Managed Functional Testing, System Integration Testing (SIT) and System Testing, and coordinated business approvals for User Acceptance Testing (UAT).",
+        "Developed testing and quality management plans covering scope, resources, schedules, quality checkpoints and dependencies."
+      ],
+      "technologies": [
+        "Jira",
+        "RTMs",
+        "Functional Testing",
+        "SIT",
+        "System Testing",
+        "UAT",
+        "CAF"
+      ]
+    }
+  ]
+}

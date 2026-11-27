@@ -1,0 +1,215 @@
+{
+  "projects": [
+    {
+      "name": "Substation Site Prioritization Framework",
+      "category": "Site analytics",
+      "description": "A multi-criteria site evaluation model that scores candidate substation locations on grid capacity, interconnection feasibility and construction readiness.",
+      "highlights": [
+        "Assessed 30+ candidate locations.",
+        "Reduced evaluation time from 6 weeks to 3 weeks."
+      ],
+      "technologies": [
+        "Microsoft Excel",
+        "GIS",
+        "Jira"
+      ],
+      "hero": {
+        "src": "assets/images/projects/substation-site-prioritization-framework-hero.jpg",
+        "alt": "Substation Site Prioritization Framework — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "Portfolio Risk & Cost Dashboard",
+      "category": "Reporting automation",
+      "description": "An automated Jira-to-Excel reporting pipeline that consolidates project milestones, cost forecasts and risk indicators across the infrastructure portfolio.",
+      "highlights": [
+        "Saved 5 hours per week in manual PMO reporting."
+      ],
+      "technologies": [
+        "Jira",
+        "Microsoft Excel"
+      ],
+      "hero": {
+        "src": "assets/images/projects/portfolio-risk-cost-dashboard-hero.jpg",
+        "alt": "Portfolio Risk & Cost Dashboard — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "flexbudget",
+      "category": "Financial analytics",
+      "description": "Power BI budgeting project for outpatient clinic networks. It splits budget variances into volume, mix, spending, wage-rate and efficiency effects, so a clinic with more patients is not reported as wasteful.",
+      "highlights": [
+        "Variance parts add up to the cent for an 18-clinic network over 24 months.",
+        "DuckDB SQL engine is the tested reference; a validator checks the Power BI project against the CSVs."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/flexbudget"
+      },
+      "hero": {
+        "src": "assets/images/projects/flexbudget-hero.jpg",
+        "alt": "flexbudget — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/flexbudget.svg"
+    },
+    {
+      "name": "promisedrift",
+      "category": "Supplier analytics",
+      "description": "Supplier-performance project for procurement buyers that scores on-time-in-full four ways from the same PO lines and explains the gap between the ERP scorecard and the first-confirmed-date number.",
+      "highlights": [
+        "Compares four OTIF definitions for about 35 tier-2 suppliers.",
+        "The gap between headline and first-confirmed OTIF splits into components that sum exactly."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/promisedrift"
+      },
+      "hero": {
+        "src": "assets/images/projects/promisedrift-hero.jpg",
+        "alt": "promisedrift — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/promisedrift.svg"
+    },
+    {
+      "name": "arrwaterfall",
+      "category": "SaaS finance analytics",
+      "description": "A SaaS ARR bridge for finance and analytics teams that separates renewals, churn, expansion and FX, so exchange-rate movement is never read as expansion.",
+      "highlights": [
+        "Grace window for renewals is parameterised (default 60 days) with a sensitivity run.",
+        "Every customer-month closes to the cent, for about 900 customers."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/arrwaterfall"
+      },
+      "hero": {
+        "src": "assets/images/projects/arrwaterfall-hero.jpg",
+        "alt": "arrwaterfall — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/arrwaterfall.svg"
+    },
+    {
+      "name": "eobacktest",
+      "category": "Inventory analytics",
+      "description": "A point-in-time inventory reserve backtester for supply-chain and finance teams. It replays four excess and obsolete reserve policies at each past quarter-end and scores them against stock that actually went unsold.",
+      "highlights": [
+        "Four reserve policies tested on 400 SKUs.",
+        "Results are exported to a statically validated Power BI model."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/eobacktest"
+      },
+      "hero": {
+        "src": "assets/images/projects/eobacktest-hero.jpg",
+        "alt": "eobacktest — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/eobacktest.svg"
+    },
+    {
+      "name": "servicelevel",
+      "category": "Workforce analytics",
+      "description": "Contact-centre analytics for workforce planners that compares four service-level definitions as ratios of sums and sets them beside an Erlang C staffing requirement per half hour.",
+      "highlights": [
+        "Four abandon rules scored over 8,064 half-hour rows (3 queues, 8 weeks).",
+        "Static validator keeps the Power BI files consistent with the mart and a metric registry."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "Erlang C"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/servicelevel"
+      },
+      "hero": {
+        "src": "assets/images/projects/servicelevel-hero.jpg",
+        "alt": "servicelevel — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/servicelevel.svg"
+    },
+    {
+      "name": "likeforlike",
+      "category": "Retail analytics",
+      "description": "Comparable-store sales for a homeware chain on a 4-5-4 fiscal calendar. Each store-week is classified as comp or given one non-comp reason, and growth splits into five buckets with no residual.",
+      "highlights": [
+        "Covers 60 stores at the start and 70 store ids over the period.",
+        "Prior-year comparison is restated after the 53-week year."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/likeforlike"
+      },
+      "hero": {
+        "src": "assets/images/projects/likeforlike-hero.jpg",
+        "alt": "likeforlike — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/likeforlike.svg"
+    },
+    {
+      "name": "countback",
+      "category": "Credit analytics",
+      "description": "A DSO analytics project for credit managers and CFOs. It measures days sales outstanding by the age of open receivables and separates seasonal sales effects from customer payment behavior.",
+      "highlights": [
+        "420 customers in three segments over 48 months.",
+        "A Shapley bridge splits DSO change into customer mix and payment behaviour."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Tableau"
+      ],
+      "links": {
+        "source": "https://github.com/sharmaaman8588-hue/countback"
+      },
+      "hero": {
+        "src": "assets/images/projects/countback-hero.jpg",
+        "alt": "countback — Concept render",
+        "caption": "Concept render"
+      },
+      "image": "assets/images/projects/countback.svg"
+    }
+  ]
+}

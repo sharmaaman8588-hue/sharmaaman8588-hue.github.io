@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "institution": "Northeastern University",
+      "degree": "Master of Science",
+      "field": "Engineering Management - Project Management",
+      "start": "Jan 2023",
+      "end": "May 2025",
+      "location": "Boston, MA"
+    },
+    {
+      "institution": "Manav Rachna University",
+      "degree": "Bachelor of Technology",
+      "field": "Electronics and Communication Engineering",
+      "start": "Jul 2015",
+      "end": "Apr 2019",
+      "location": "Faridabad, India"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Aman Sharma",
+  "title": "Project Manager | Infrastructure Delivery & Data Analytics",
+  "summary": "Project Manager with 6+ years of experience in electrical infrastructure deployment, transmission and distribution (T&D), and enterprise programs across portfolios exceeding $20M. I turn schedules, budgets and risk data into dashboards and reports that keep delivery visible, and I pair an engineering background with project controls and utility coordination.",
+  "location": "Boston, MA (Open to Relocation)",
+  "photo": {
+    "src": "assets/images/aman-sharma.jpg",
+    "alt": "Portrait of Aman Sharma"
+  },
+  "readouts": [
+    {
+      "value": "$20M+",
+      "label": "portfolios managed"
+    },
+    {
+      "value": "8+ sites",
+      "label": "across 5+ highway corridors on the NEVI rollout"
+    },
+    {
+      "value": "15+",
+      "label": "pre-construction scope changes resolved"
+    },
+    {
+      "value": "100%",
+      "label": "on-time Phase 1 completion"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/aman-sharma-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/sharmaaman8588-hue",
+    "email": "sharma.aman8588@gmail.com",
+    "phone": "857-693-3222"
+  }
+}
